@@ -1,0 +1,7 @@
+{
+  "name": "clawd-world",
+  "owner": { "name": "rumoii" },
+  "plugins": [
+    { "name": "clawd-world", "source": "./", "description": "A little pixel world above the Claude Code prompt where Clawd acts out what Claude is doing." }
+  ]
+}

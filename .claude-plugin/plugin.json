@@ -1,0 +1,7 @@
+{
+  "name": "clawd-world",
+  "version": "0.0.1",
+  "description": "A little pixel world above the Claude Code prompt: Clawd acts out what Claude is doing, with costumes, subagent friends and an idle life.",
+  "author": { "name": "rumoii" },
+  "license": "MIT"
+}
